@@ -1,31 +1,34 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sarthak Goel — AI Engineer & Developer</title>
-  <meta name="description" content="Portfolio of Sarthak Goel — AI Engineer, Full-Stack Developer, and B.Tech Computer Engineering student at Thapar Institute." />
+  <title>Sarthak Goel â€” AI Engineer & Backend Developer</title>
+  <meta name="description" content="Premium portfolio of Sarthak Goel â€” AI Engineer, Full-Stack Developer, and B.Tech Computer Engineering student at Thapar Institute." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/cursor.css" />
 </head>
 <body>
   <!-- Custom cursor -->
   <div class="cursor-dot" id="cursorDot"></div>
   <div class="cursor-ring" id="cursorRing"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
 
   <!-- Scroll progress -->
   <div class="scroll-progress" id="scrollProgress"></div>
 
-  <!-- Particle canvas background -->
-  <canvas id="particleCanvas"></canvas>
-
-  <!-- Animated gradient blobs -->
-  <div class="blob blob-1"></div>
-  <div class="blob blob-2"></div>
-  <div class="blob blob-3"></div>
+  <!-- Premium gradient background -->
+  <div class="premium-bg">
+    <canvas id="particleCanvas"></canvas>
+    <div class="gradient-orb orb-1"></div>
+    <div class="gradient-orb orb-2"></div>
+    <div class="gradient-orb orb-3"></div>
+    <div class="gradient-orb orb-4"></div>
+  </div>
 
   <!-- Noise overlay -->
   <div class="noise"></div>
@@ -34,15 +37,15 @@
   <nav class="navbar" id="navbar">
     <div class="nav-inner">
       <a href="#hero" class="nav-logo">
-        <span class="logo-mark">SG</span>
+        <span class="logo-icon">âš¡</span>
+        <span class="logo-text">SG</span>
       </a>
       <ul class="nav-links" id="navLinks">
         <li><a href="#hero" class="nav-link active">Home</a></li>
         <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#skills" class="nav-link">Skills</a></li>
         <li><a href="#experience" class="nav-link">Experience</a></li>
         <li><a href="#projects" class="nav-link">Projects</a></li>
-        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
@@ -51,234 +54,297 @@
     </div>
   </nav>
 
-  <!-- HERO -->
+  <!-- HERO SECTION -->
   <header class="hero" id="hero">
-    <div class="hero-content">
-      <p class="hero-greeting reveal"><span class="wave">👋</span> Hello, I'm</p>
-      <h1 class="hero-name reveal" data-delay="0.1">Sarthak <span class="gradient-text">Goel</span></h1>
-      <h2 class="hero-role reveal" data-delay="0.2">
-        <span id="typed"></span><span class="cursor-blink">|</span>
-      </h2>
-      <p class="hero-tagline reveal" data-delay="0.3">
-        AI Engineer crafting intelligent systems with LLMs, RAG pipelines, and full-stack precision.
-      </p>
-      <div class="hero-cta reveal" data-delay="0.4">
-        <a href="#projects" class="btn btn-primary magnetic">
-          <span>View My Work</span><i class="fa-solid fa-arrow-right"></i>
-        </a>
-        <a href="#contact" class="btn btn-ghost magnetic">
-          <i class="fa-solid fa-paper-plane"></i><span>Get In Touch</span>
-        </a>
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge reveal">
+          <span class="badge-dot"></span>
+          <span>Available for freelance & full-time</span>
+        </div>
+
+        <h1 class="hero-title reveal" data-delay="0.1">
+          <span class="hero-role-primary">AI Engineer</span>
+          <span class="gradient-text-hero hero-role-secondary">&amp; Backend Developer</span>
+        </h1>
+
+        <p class="hero-subtitle reveal" data-delay="0.2">
+          Building intelligent systems with LLMs, RAG architectures, and production-grade backend solutions. Crafting the future, one algorithm at a time.
+        </p>
+
+        <div class="hero-cta reveal" data-delay="0.3">
+          <a href="#projects" class="btn btn-primary magnetic">
+            <i class="fa-solid fa-rocket"></i>
+            <span>Explore My Work</span>
+          </a>
+          <a href="#contact" class="btn btn-secondary magnetic">
+            <i class="fa-solid fa-arrow-right"></i>
+            <span>Let's Talk</span>
+          </a>
+        </div>
+
+        <div class="hero-socials reveal" data-delay="0.4">
+          <a href="https://github.com/sarthakgoel075" target="_blank" rel="noopener" class="social-btn magnetic" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/sarthak-goel-935326264/" target="_blank" rel="noopener" class="social-btn magnetic" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://leetcode.com/u/sarthakgoel84/" target="_blank" rel="noopener" class="social-btn magnetic" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+          <a href="mailto:sarthakgoel20112004@gmail.com" class="social-btn magnetic" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
       </div>
-      <div class="hero-socials reveal" data-delay="0.5">
-        <a href="https://github.com/sarthakgoel075" target="_blank" rel="noopener" class="social-link magnetic" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/sarthak-goel-935326264/" target="_blank" rel="noopener" class="social-link magnetic" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-        <a href="https://leetcode.com/u/sarthakgoel84/" target="_blank" rel="noopener" class="social-link magnetic" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
-        <a href="mailto:sarthakgoel20112004@gmail.com" class="social-link magnetic" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+
+      <div class="hero-portrait reveal" data-delay="0.25">
+        <div class="portrait-ring"></div>
+        <div class="portrait-frame">
+          <img src="sarthak_image_new.jpg" alt="Sarthak Goel â€” AI Engineer and Backend Developer">
+        </div>
+        <div class="portrait-label">
+          <span class="portrait-status"></span>
+          <div><strong>SARTHAK GOEL</strong><small>AI / BACKEND</small></div>
+        </div>
       </div>
     </div>
-    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
-      <span class="mouse"><span class="wheel"></span></span>
-      <span class="scroll-text">Scroll</span>
-    </a>
+
+    <div class="scroll-indicator" id="scrollIndicator"><span></span></div>
   </header>
 
-  <!-- ABOUT -->
-  <section class="section" id="about">
+  <!-- ABOUT SECTION -->
+  <section class="section about-section" id="about">
     <div class="container">
-      <div class="section-head reveal">
-        <span class="section-num">01</span>
-        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      <div class="section-header reveal">
+        <span class="section-label">01 â€” Introduction</span>
+        <h2 class="section-title">About <span class="gradient-text-hero">Me</span></h2>
       </div>
-      <div class="about-grid">
-        <div class="about-text reveal" data-delay="0.1">
-          <p class="lead">
-            I'm a <strong>Computer Engineering</strong> undergrad at <strong>Thapar Institute</strong> with a <strong>9.02 CGPA</strong>, passionate about building production-grade AI systems.
-          </p>
-          <p>
-            From developing an internal <strong>LLM evaluation system</strong> at Pibit.ai to engineering a <strong>multilingual GenAI voice assistant</strong> at LG Electronics, I love turning research into real, working products. I work across the stack — RAG architectures, prompt engineering, FastAPI backends, and React frontends.
-          </p>
-          <p>
-            When I'm not shipping features, I'm solving <strong>600+ DSA problems</strong> on LeetCode, GFG, and Codeforces to keep my fundamentals razor-sharp.
-          </p>
-          <div class="about-stats">
-            <div class="stat">
-              <span class="stat-num" data-count="600" data-suffix="+">0</span>
-              <span class="stat-label">DSA Problems Solved</span>
+
+      <div class="about-content">
+        <div class="about-main reveal" data-delay="0.1">
+          <div class="about-text-block">
+            <p class="about-lead">
+              I'm Sarthak Goel, a Computer Engineering student at <strong>Thapar Institute</strong> with a passion for building cutting-edge AI systems and scalable backends.
+            </p>
+            <p>
+              From developing internal <strong>LLM evaluation systems</strong> at Pibit.ai to engineering <strong>multilingual GenAI voice assistants</strong> at LG Electronics, I transform complex problems into elegant, production-ready solutions. My expertise spans the entire stackâ€”from RAG architectures and prompt engineering to FastAPI backends and React frontends.
+            </p>
+            <p>
+              When not shipping features, I'm solving <strong>600+ DSA problems</strong> to maintain razor-sharp fundamentals and exploring the latest advancements in agentic AI and evaluation frameworks.
+            </p>
+          </div>
+
+          <div class="about-stats-grid">
+            <div class="stat-card reveal" data-delay="0.15">
+              <span class="stat-value" data-count="600" data-suffix="+">600+</span>
+              <span class="stat-label">DSA Problems</span>
             </div>
-            <div class="stat">
-              <span class="stat-num" data-count="3" data-suffix="">0</span>
+            <div class="stat-card reveal" data-delay="0.2">
+              <span class="stat-value" data-count="4">4</span>
               <span class="stat-label">Internships</span>
             </div>
-            <div class="stat">
-              <span class="stat-num" data-count="9.02" data-suffix="" data-decimals="2">0</span>
+            <div class="stat-card reveal" data-delay="0.25">
+              <span class="stat-value" data-count="9.01" data-decimals="2">9.01</span>
               <span class="stat-label">CGPA</span>
             </div>
-            <div class="stat">
-              <span class="stat-num" data-count="3.4" data-suffix="L+" data-decimals="1">0</span>
+            <div class="stat-card reveal" data-delay="0.3">
+              <span class="stat-value" data-count="3.4" data-decimals="1" data-suffix="L+">₹3.4L+</span>
               <span class="stat-label">Scholarship Won</span>
             </div>
           </div>
         </div>
-        <div class="about-card reveal" data-delay="0.2">
-          <div class="education-block">
-            <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
-            <div class="edu-item">
-              <div class="edu-head">
-                <span class="edu-degree">B.Tech, Computer Engineering</span>
-                <span class="edu-year">2022 — 2026</span>
+
+        <div class="about-sidebar reveal" data-delay="0.2">
+          <div class="glass-card education-card">
+            <h3 class="card-title">
+              <i class="fa-solid fa-graduation-cap"></i>
+              Education
+            </h3>
+            
+            <div class="education-item active">
+              <div class="edu-header">
+                <h4>B.Tech, Computer Engineering â€” Completed</h4>
+                <span class="edu-year">2022 â€” 2026</span>
               </div>
-              <span class="edu-school">Thapar Institute of Engineering & Technology</span>
-              <span class="edu-meta">Patiala, Punjab · CGPA: 9.02</span>
+              <p class="edu-school">Thapar Institute of Engineering & Technology</p>
+              <p class="edu-detail">Patiala, Punjab</p>
+              <p class="edu-cgpa">CGPA: <strong>9.01</strong></p>
+              <span class="edu-badge">Degree Completed</span>
             </div>
-            <div class="edu-item">
-              <div class="edu-head">
-                <span class="edu-degree">Class XII (CBSE)</span>
-                <span class="edu-year">2020 — 2022</span>
+
+            <div class="education-item">
+              <div class="edu-header">
+                <h4>Class XII (CBSE)</h4>
+                <span class="edu-year">2020 â€” 2022</span>
               </div>
-              <span class="edu-school">Silver Bells Public School</span>
-              <span class="edu-meta">Shamli, Uttar Pradesh · 95.0%</span>
+              <p class="edu-school">Silver Bells Public School</p>
+              <p class="edu-detail">Shamli, Uttar Pradesh</p>
+              <p class="edu-score">Score: <strong>95.0%</strong></p>
             </div>
           </div>
-          <div class="location-block">
+
+          <div class="glass-card location-card">
             <i class="fa-solid fa-location-dot"></i>
-            <span>Shamli, Uttar Pradesh, India</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SKILLS -->
-  <section class="section" id="skills">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="section-num">02</span>
-        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
-      </div>
-      <div class="skills-grid">
-        <div class="skill-card reveal" data-delay="0.05">
-          <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
-          <h3>Languages</h3>
-          <div class="skill-tags">
-            <span class="tag">Python</span>
-            <span class="tag">C++</span>
-            <span class="tag">SQL</span>
-            <span class="tag">JavaScript</span>
-          </div>
-        </div>
-        <div class="skill-card reveal" data-delay="0.1">
-          <div class="skill-icon"><i class="fa-solid fa-layer-group"></i></div>
-          <h3>Frameworks & Tools</h3>
-          <div class="skill-tags">
-            <span class="tag">FastAPI</span>
-            <span class="tag">ReactJS</span>
-            <span class="tag">MongoDB</span>
-            <span class="tag">Selenium</span>
-          </div>
-        </div>
-        <div class="skill-card reveal" data-delay="0.15">
-          <div class="skill-icon"><i class="fa-solid fa-brain"></i></div>
-          <h3>Data & AI</h3>
-          <div class="skill-tags">
-            <span class="tag">TensorFlow</span>
-            <span class="tag">Pandas</span>
-            <span class="tag">NumPy</span>
-            <span class="tag">FAISS</span>
-            <span class="tag">RAG</span>
-            <span class="tag">LLM Evaluation</span>
-          </div>
-        </div>
-        <div class="skill-card reveal" data-delay="0.2">
-          <div class="skill-icon"><i class="fa-solid fa-terminal"></i></div>
-          <h3>Platforms</h3>
-          <div class="skill-tags">
-            <span class="tag">Linux</span>
-            <span class="tag">Postman</span>
-            <span class="tag">PowerBI</span>
-          </div>
-        </div>
-        <div class="skill-card reveal" data-delay="0.25">
-          <div class="skill-icon"><i class="fa-solid fa-book"></i></div>
-          <h3>Core Subjects</h3>
-          <div class="skill-tags">
-            <span class="tag">DSA</span>
-            <span class="tag">OOPs</span>
-            <span class="tag">DBMS</span>
-            <span class="tag">OS</span>
-            <span class="tag">CN</span>
-            <span class="tag">AI</span>
-          </div>
-        </div>
-        <div class="skill-card skill-card-cta reveal" data-delay="0.3">
-          <div class="skill-icon"><i class="fa-solid fa-rocket"></i></div>
-          <h3>Always Learning</h3>
-          <p>Exploring agentic AI, MCP servers, and evaluation frameworks.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section class="section" id="experience">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="section-num">03</span>
-        <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-top">
-              <span class="timeline-date"><i class="fa-regular fa-calendar"></i> Jan 2026 — Present</span>
-              <span class="timeline-badge">Current</span>
+            <div>
+              <p class="location-title">Based In</p>
+              <p>Shamli, Uttar Pradesh, India</p>
             </div>
-            <h3 class="timeline-role">AI Intern</h3>
-            <h4 class="timeline-company"><i class="fa-solid fa-building"></i> Pibit.ai · HSR Layout, Bangalore</h4>
+          </div>
+        </div>
+      </div>
+
+      <!-- Compact profile strip -->
+      <div class="about-gallery reveal" data-delay="0.3">
+        <div class="profile-strip glass-card">
+          <span>AI ENGINEERING</span>
+          <i></i>
+          <span>BACKEND SYSTEMS</span>
+          <i></i>
+          <span>FULL-STACK DEVELOPMENT</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ASK SARTHAK -->
+  <section class="section ask-section" id="ask">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">02 — Interview me</span>
+        <h2 class="section-title">Ask <span class="gradient-text-hero">Sarthak</span></h2>
+      </div>
+
+      <div class="ask-grid reveal" data-delay="0.1">
+        <aside class="ask-intro">
+          <div class="ask-status"><span></span> Resume assistant online</div>
+          <p>Ask about my experience, projects, education, skills, or availability. Responses are grounded in my resume and portfolio.</p>
+          <div class="ask-prompts">
+            <button type="button" data-question="What are Sarthak's strongest AI skills?">Strongest AI skills</button>
+            <button type="button" data-question="Tell me about Sarthak's current role at Eli Lilly.">Current Eli Lilly role</button>
+            <button type="button" data-question="Summarize Sarthak's multilingual voice assistant project.">Voice assistant project</button>
+            <button type="button" data-question="Why should I hire Sarthak?">Why hire Sarthak?</button>
+          </div>
+        </aside>
+
+        <div class="assistant-panel">
+          <div class="assistant-head">
+            <div class="assistant-avatar">SG</div>
+            <div><strong>Portfolio Assistant</strong><span>Grounded in Sarthak's resume</span></div>
+          </div>
+          <div class="chat-messages" id="chatMessages" aria-live="polite">
+            <div class="chat-message assistant">Hi — I'm Sarthak's portfolio assistant. Ask me anything about his education, experience, projects, or technical stack.</div>
+          </div>
+          <form class="chat-form" id="chatForm">
+            <input id="chatInput" type="text" autocomplete="off" placeholder="Ask about Sarthak's experience..." aria-label="Ask a question">
+            <button type="submit" aria-label="Send message"><i class="fa-solid fa-arrow-up"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+  <section class="section experience-section" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">03 â€” Work</span>
+        <h2 class="section-title">Professional <span class="gradient-text-hero">Experience</span></h2>
+      </div>
+
+      <div class="career-road reveal" data-delay="0.1">
+        <div class="career-road-track" aria-hidden="true">
+          <span class="road-marker road-marker-one"></span>
+          <span class="road-marker road-marker-two"></span>
+          <span class="road-car"><i class="fa-solid fa-location-arrow"></i></span>
+        </div>
+        <div class="timeline">
+        <div class="timeline-item glass-card">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-body">
+            <div class="timeline-header">
+              <h3>Product Development Intern (Full Stack)</h3>
+              <span class="badge badge-active">Current</span>
+            </div>
+            <p class="timeline-company">Eli Lilly and Company â€” India</p>
+            <p class="timeline-date">
+              <i class="fa-regular fa-calendar"></i>
+              Aug 2026 â€” Present
+            </p>
             <ul class="timeline-list">
-              <li>Built an internal <strong>LLM evaluation system (PyEval)</strong> to compare expected vs generated outputs, improving evaluation accuracy by <strong>25%</strong>.</li>
-              <li>Developed an <strong>MCP server</strong> enabling conversational querying of evaluation data, reducing manual analysis by <strong>40%</strong>.</li>
-              <li>Designed prompt experiments across multiple PRs, improving response quality and reducing incorrect outputs by <strong>20%</strong>.</li>
-              <li>Implemented <strong>OCR evaluation metrics</strong> (IoU-based bounding box analysis) for detailed error classification.</li>
-              <li>Used SQL queries to analyze trends and generate automated reports for stakeholders.</li>
+              <li>Developing an end-to-end <strong>Data Lineage & Pipeline Observability module</strong>, mapping source buckets, datasets, and downstream dependencies across the enterprise.</li>
+              <li>Implementing <strong>LLM-powered repository analysis</strong> with Cortex AI Agents to extract job-level lineage, column dependencies, transformations, and input/output datasets.</li>
+              <li>Evaluating dynamic runtime lineage limits and building <strong>SDK-based runtime tracking</strong> for generated paths, job dependencies, and column-level transformations.</li>
+              <li>Complementing static repository analysis with runtime observability to improve enterprise data traceability.</li>
             </ul>
           </div>
         </div>
 
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-top">
-              <span class="timeline-date"><i class="fa-regular fa-calendar"></i> Jun — Jul 2025</span>
+        <div class="timeline-item glass-card">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-body">
+            <div class="timeline-header">
+              <h3>AI Intern</h3>
             </div>
-            <h3 class="timeline-role">Intern — GenAI</h3>
-            <h4 class="timeline-company"><i class="fa-solid fa-building"></i> LG Electronics India · Noida Sector 16</h4>
+            <p class="timeline-company">Pibit.ai — HSR Layout, Bangalore</p>
+            <p class="timeline-date">
+              <i class="fa-regular fa-calendar"></i>
+              Jan â€” Jul 2026
+            </p>
             <ul class="timeline-list">
-              <li><strong>GenAI Voice Assistant:</strong> Built a multilingual pipeline using FastWhisper, Mistral, MBART, and IndicParler-TTS with low latency.</li>
-              <li>Integrated <strong>FAISS + SQLite (RAG)</strong> to improve response relevance, increasing retrieval accuracy by <strong>30%</strong>.</li>
-              <li><strong>Sentiment Analysis:</strong> Scraped 10K+ reviews and trained a TensorFlow model achieving <strong>90%+ accuracy</strong>.</li>
-              <li>Visualized insights using PowerBI dashboards and automated pipelines via Linux cron jobs.</li>
+              <li>Built internal <strong>LLM evaluation system (PyEval)</strong> improving accuracy by <strong>25%</strong></li>
+              <li>Developed <strong>MCP server</strong> for conversational data querying, reducing manual analysis by <strong>40%</strong></li>
+              <li>Designed prompt experiments across multiple PRs improving response quality by <strong>20%</strong></li>
+              <li>Implemented <strong>OCR evaluation metrics</strong> using IoU-based bounding box analysis</li>
+              <li>Analyzed trends with SQL and generated automated stakeholder reports</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item glass-card">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-body">
+            <div class="timeline-header">
+              <h3>GenAI Intern</h3>
+            </div>
+            <p class="timeline-company">LG Electronics India â€” Noida Sector 16</p>
+            <p class="timeline-date">
+              <i class="fa-regular fa-calendar"></i>
+              Jun â€” Jul 2025
+            </p>
+            <ul class="timeline-list">
+              <li>Built <strong>multilingual GenAI voice assistant</strong> with FastWhisper, Mistral, MBART, and IndicParler-TTS</li>
+              <li>Integrated <strong>FAISS + SQLite (RAG)</strong> improving retrieval accuracy by <strong>30%</strong></li>
+              <li>Trained TensorFlow sentiment analysis model on 10K+ reviews achieving <strong>90%+ accuracy</strong></li>
+              <li>Visualized insights with PowerBI dashboards and automated Linux cron pipelines</li>
             </ul>
             <div class="timeline-links">
-              <a href="https://github.com/sarthakgoel075/Multilingual-Voice-Assistant" target="_blank" rel="noopener" class="mini-link"><i class="fa-brands fa-github"></i> Voice Assistant</a>
-              <a href="https://github.com/sarthakgoel075/Customer-Sentiment-Analysis" target="_blank" rel="noopener" class="mini-link"><i class="fa-brands fa-github"></i> Sentiment Analysis</a>
+              <a href="https://github.com/sarthakgoel075/Multilingual-Voice-Assistant" target="_blank" class="link-tag">
+                <i class="fa-brands fa-github"></i>Voice Assistant
+              </a>
+              <a href="https://github.com/sarthakgoel075/Customer-Sentiment-Analysis" target="_blank" class="link-tag">
+                <i class="fa-brands fa-github"></i>Sentiment Analysis
+              </a>
             </div>
           </div>
         </div>
 
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-top">
-              <span class="timeline-date"><i class="fa-regular fa-calendar"></i> Nov 2024 — Jul 2025</span>
+        <div class="timeline-item glass-card">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-body">
+            <div class="timeline-header">
+              <h3>GenAI Chatbot Developer</h3>
             </div>
-            <h3 class="timeline-role">GenAI Chatbot Developer</h3>
-            <h4 class="timeline-company"><i class="fa-solid fa-building"></i> Samsung PRISM R&D · Remote / Hybrid</h4>
-            <p class="timeline-sub">GenAI Chatbot for Network FCA PSC Correlation</p>
+            <p class="timeline-company">Samsung PRISM R&D — Remote / Hybrid</p>
+            <p class="timeline-date">
+              <i class="fa-regular fa-calendar"></i>
+              Nov 2024 â€” Jul 2025
+            </p>
+            <p class="timeline-description">Network FCA PSC Correlation Chatbot</p>
             <ul class="timeline-list">
-              <li>Built a <strong>ReactJS frontend</strong> for a GenAI-powered network troubleshooting chatbot.</li>
-              <li>Integrated <strong>RAG architecture</strong> with LLaMA and Mistral models for context-aware responses.</li>
+              <li>Built <strong>ReactJS frontend</strong> for GenAI-powered network troubleshooting chatbot</li>
+              <li>Integrated <strong>RAG architecture</strong> with LLaMA and Mistral models for context-aware responses</li>
             </ul>
           </div>
         </div>
@@ -286,177 +352,264 @@
     </div>
   </section>
 
-  <!-- PROJECTS -->
-  <section class="section" id="projects">
+  <!-- PROJECTS SECTION -->
+  <section class="section projects-section" id="projects">
     <div class="container">
-      <div class="section-head reveal">
-        <span class="section-num">04</span>
-        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      <div class="section-header reveal">
+        <span class="section-label">03 â€” Showcase</span>
+        <h2 class="section-title">Featured <span class="gradient-text-hero">Projects</span></h2>
       </div>
-      <div class="projects-grid">
-        <article class="project-card tilt reveal" data-delay="0.1">
-          <div class="project-glow"></div>
-          <div class="project-header">
-            <i class="fa-solid fa-user-graduate project-icon"></i>
-            <span class="project-date">Mar — May 2025</span>
+
+      <div class="project-system reveal" data-delay="0.1">
+        <article class="case-study case-study-voice">
+          <div class="case-index">01 <span>/ 03</span></div>
+          <div class="case-visual">
+            <div class="chat-terminal">
+              <div class="terminal-bar">
+                <span class="terminal-status"></span>
+                <span class="terminal-live">LIVE</span>
+              </div>
+              <div class="voice-orb"><i class="fa-solid fa-microphone-lines"></i></div>
+              <div class="waveform" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <div class="chat-lines">
+                <div class="chat-line user"><span>INPUT</span> à¤¹à¤¿à¤‚à¤¦à¥€ à¤®à¥‡à¤‚ à¤œà¤µà¤¾à¤¬ à¤¦à¥‹</div>
+                <div class="chat-line system"><span>RAG</span> Matching document context...</div>
+                <div class="chat-line output"><span>VOICE</span> Response generated & spoken</div>
+              </div>
+            </div>
           </div>
-          <h3 class="project-title">Student Management System</h3>
-          <p class="project-desc">A full-stack app with RESTful APIs and optimized database performance for academic data management.</p>
-          <div class="project-tags">
-            <span class="tag">React</span>
-            <span class="tag">FastAPI</span>
-            <span class="tag">MongoDB</span>
-          </div>
-          <div class="project-footer">
-            <span class="project-feature"><i class="fa-solid fa-check"></i> RESTful APIs</span>
-            <span class="project-feature"><i class="fa-solid fa-check"></i> Query Optimization</span>
+          <div class="case-copy">
+            <div class="case-kicker"><span></span> AI SYSTEM Â· INDIA Â· 2025</div>
+            <h3>Multilingual Voice<br><em>Assistant</em></h3>
+            <p>An end-to-end voice intelligence pipeline that listens in regional Indian languages, retrieves grounded context, and responds with natural speech.</p>
+            <div class="case-metrics">
+              <div><strong>ASR</strong><span>Whisper / Citrinet</span></div>
+              <div><strong>RAG</strong><span>SQL + PDF</span></div>
+              <div><strong>TTS</strong><span>Indic-TTS</span></div>
+            </div>
+            <div class="project-tags">
+              <span class="tag">Python</span><span class="tag">Whisper</span><span class="tag">LLM</span><span class="tag">RAG</span><span class="tag">Indic-TTS</span>
+            </div>
+            <div class="case-actions">
+              <a href="https://github.com/sarthakgoel075/Multilingual-Voice-Assistant" target="_blank" rel="noopener" class="case-link">View repository <i class="fa-brands fa-github"></i></a>
+            </div>
           </div>
         </article>
 
-        <article class="project-card tilt reveal" data-delay="0.2">
-          <div class="project-glow"></div>
-          <div class="project-header">
-            <i class="fa-solid fa-baseball-bat-ball project-icon"></i>
-            <span class="project-date">Oct — Dec 2024</span>
+        <article class="case-study case-study-sentiment">
+          <div class="case-index">02 <span>/ 03</span></div>
+          <div class="case-visual">
+            <div class="analytics-terminal">
+              <div class="terminal-bar"><span class="terminal-status amber"></span><span>SENTIMENT_MODEL.keras</span><span class="terminal-live">92%</span></div>
+              <div class="sentiment-donut">
+                <div class="donut-core"><strong>92%</strong><span>ACCURACY</span></div>
+              </div>
+              <div class="analytics-grid">
+                <div><span>Positive</span><strong>64%</strong><i style="--value:64%"></i></div>
+                <div><span>Neutral</span><strong>21%</strong><i style="--value:21%"></i></div>
+                <div><span>Negative</span><strong>15%</strong><i style="--value:15%"></i></div>
+              </div>
+            </div>
           </div>
-          <h3 class="project-title">Cricket Management System</h3>
-          <p class="project-desc">A database-driven system for managing cricket tournaments, players, and automated statistics & leaderboards.</p>
-          <div class="project-tags">
-            <span class="tag">Python</span>
-            <span class="tag">SQL</span>
-          </div>
-          <div class="project-footer">
-            <span class="project-feature"><i class="fa-solid fa-check"></i> Tournament Tracking</span>
-            <span class="project-feature"><i class="fa-solid fa-check"></i> Auto Leaderboards</span>
-          </div>
-        </article>
-
-        <article class="project-card tilt reveal" data-delay="0.3">
-          <div class="project-glow"></div>
-          <div class="project-header">
-            <i class="fa-solid fa-microphone-lines project-icon"></i>
-            <span class="project-date">2025</span>
-          </div>
-          <h3 class="project-title">Multilingual Voice Assistant</h3>
-          <p class="project-desc">A low-latency multilingual GenAI pipeline with Whisper, Mistral, MBART & TTS, backed by FAISS+SQLite RAG.</p>
-          <div class="project-tags">
-            <span class="tag">FastWhisper</span>
-            <span class="tag">Mistral</span>
-            <span class="tag">FAISS</span>
-            <span class="tag">RAG</span>
-          </div>
-          <div class="project-footer">
-            <a href="https://github.com/sarthakgoel075/Multilingual-Voice-Assistant" target="_blank" rel="noopener" class="project-link"><i class="fa-brands fa-github"></i> Source Code</a>
+          <div class="case-copy">
+            <div class="case-kicker"><span></span> ML SYSTEM Â· NLP Â· 2025</div>
+            <h3>Customer Sentiment<br><em>Intelligence</em></h3>
+            <p>An end-to-end review intelligence platform comparing LG and Samsung products through automated scraping, NLP modeling, and interactive Power BI reporting.</p>
+            <div class="case-metrics">
+              <div><strong>92%</strong><span>Deep learning</span></div>
+              <div><strong>10K+</strong><span>Review corpus</span></div>
+              <div><strong>4</strong><span>Model classes</span></div>
+            </div>
+            <div class="project-tags">
+              <span class="tag">Selenium</span><span class="tag">Python</span><span class="tag">Keras</span><span class="tag">Power BI</span><span class="tag">NLP</span>
+            </div>
+            <div class="case-actions">
+              <a href="https://github.com/sarthakgoel075/Customer-Sentiment-Analysis" target="_blank" rel="noopener" class="case-link">View repository <i class="fa-brands fa-github"></i></a>
+            </div>
           </div>
         </article>
 
-        <article class="project-card tilt reveal" data-delay="0.4">
-          <div class="project-glow"></div>
-          <div class="project-header">
-            <i class="fa-solid fa-chart-line project-icon"></i>
-            <span class="project-date">2025</span>
+        <article class="case-study case-study-fullstack">
+          <div class="case-index">03 <span>/ 03</span></div>
+          <div class="case-visual">
+            <div class="dashboard-terminal">
+              <aside class="dash-sidebar"><b>SG</b><i class="active"></i><i></i><i></i><i></i></aside>
+              <div class="dash-main">
+                <div class="dash-top"><span>Student / Overview</span><i></i></div>
+                <div class="dash-stats"><div><span>Students</span><strong>1,248</strong></div><div><span>Courses</span><strong>38</strong></div><div><span>Active</span><strong>96%</strong></div></div>
+                <div class="dash-table"><div><b>Student</b><b>Course</b><b>Status</b></div><div><span>Aarav M.</span><span>Computer Eng.</span><em>Active</em></div><div><span>Diya S.</span><span>Data Science</span><em>Active</em></div><div><span>Rohan K.</span><span>AI Systems</span><em>Active</em></div></div>
+              </div>
+            </div>
           </div>
-          <h3 class="project-title">Customer Sentiment Analysis</h3>
-          <p class="project-desc">Scraped 10K+ reviews and trained a TensorFlow model with 90%+ accuracy, visualized via PowerBI dashboards.</p>
-          <div class="project-tags">
-            <span class="tag">TensorFlow</span>
-            <span class="tag">PowerBI</span>
-            <span class="tag">Selenium</span>
-          </div>
-          <div class="project-footer">
-            <a href="https://github.com/sarthakgoel075/Customer-Sentiment-Analysis" target="_blank" rel="noopener" class="project-link"><i class="fa-brands fa-github"></i> Source Code</a>
+          <div class="case-copy">
+            <div class="case-kicker"><span></span> FULL-STACK APP Â· 2025</div>
+            <h3>Student Management<br><em>System</em></h3>
+            <p>A complete academic operations platform for managing student records, courses, attendance data, and institutional workflows through a responsive interface.</p>
+            <div class="case-metrics">
+              <div><strong>REST</strong><span>API architecture</span></div>
+              <div><strong>CRUD</strong><span>Complete workflows</span></div>
+              <div><strong>SQL</strong><span>Optimized queries</span></div>
+            </div>
+            <div class="project-tags">
+              <span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">MongoDB</span><span class="tag">REST API</span>
+            </div>
+            <div class="case-actions">
+              <a href="#" class="case-link">Project details <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ACHIEVEMENTS -->
-  <section class="section" id="achievements">
+  <!-- SKILLS SECTION -->
+  <section class="section skills-section" id="skills">
     <div class="container">
-      <div class="section-head reveal">
-        <span class="section-num">05</span>
-        <h2 class="section-title">Achieve<span class="gradient-text">ments</span></h2>
+      <div class="section-header reveal">
+        <span class="section-label">04 â€” Arsenal</span>
+        <h2 class="section-title">Technical <span class="gradient-text-hero">Expertise</span></h2>
       </div>
-      <div class="achievements-grid">
-        <div class="achievement-card reveal" data-delay="0.1">
-          <div class="achievement-icon"><i class="fa-solid fa-code"></i></div>
-          <h3>600+ DSA Problems</h3>
-          <p>Solved across LeetCode, GeeksforGeeks, and Codeforces — keeping fundamentals sharp.</p>
+
+      <div class="skills-grid reveal" data-delay="0.1">
+        <div class="skill-category glass-card">
+          <h3><i class="fa-solid fa-code"></i> Languages</h3>
+          <div class="skill-items">
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">C++</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">SQL</span>
+          </div>
         </div>
-        <div class="achievement-card reveal" data-delay="0.2">
-          <div class="achievement-icon"><i class="fa-solid fa-trophy"></i></div>
-          <h3>₹3.4L+ Scholarships</h3>
-          <p>Awarded for academic excellence and JEE performance.</p>
+
+        <div class="skill-category glass-card">
+          <h3><i class="fa-solid fa-layer-group"></i> Backend & Frameworks</h3>
+          <div class="skill-items">
+            <span class="skill-pill">FastAPI</span>
+            <span class="skill-pill">Django</span>
+            <span class="skill-pill">MongoDB</span>
+            <span class="skill-pill">PostgreSQL</span>
+          </div>
         </div>
-        <div class="achievement-card reveal" data-delay="0.3">
-          <div class="achievement-icon"><i class="fa-solid fa-star"></i></div>
-          <h3>9.02 CGPA</h3>
-          <p>Consistently among the top performers at Thapar Institute.</p>
+
+        <div class="skill-category glass-card">
+          <h3><i class="fa-solid fa-brain"></i> AI & Data</h3>
+          <div class="skill-items">
+            <span class="skill-pill">LLMs</span>
+            <span class="skill-pill">RAG</span>
+            <span class="skill-pill">TensorFlow</span>
+            <span class="skill-pill">FAISS</span>
+            <span class="skill-pill">Pandas</span>
+            <span class="skill-pill">NumPy</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card">
+          <h3><i class="fa-solid fa-palette"></i> Frontend</h3>
+          <div class="skill-items">
+            <span class="skill-pill">ReactJS</span>
+            <span class="skill-pill">HTML/CSS</span>
+            <span class="skill-pill">TypeScript</span>
+            <span class="skill-pill">Tailwind</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card">
+          <h3><i class="fa-solid fa-toolbox"></i> Tools & DevOps</h3>
+          <div class="skill-items">
+            <span class="skill-pill">Git</span>
+            <span class="skill-pill">Docker</span>
+            <span class="skill-pill">Linux</span>
+            <span class="skill-pill">Postman</span>
+            <span class="skill-pill">PowerBI</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card">
+          <h3><i class="fa-solid fa-book"></i> Core CS</h3>
+          <div class="skill-items">
+            <span class="skill-pill">DSA</span>
+            <span class="skill-pill">OOPs</span>
+            <span class="skill-pill">DBMS</span>
+            <span class="skill-pill">OS</span>
+            <span class="skill-pill">CN</span>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section class="section" id="contact">
+  <!-- CONTACT SECTION -->
+  <section class="section contact-section" id="contact">
     <div class="container">
-      <div class="section-head reveal">
-        <span class="section-num">06</span>
-        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+      <div class="section-header reveal">
+        <span class="section-label">05 â€” Connect</span>
+        <h2 class="section-title">Let's Work <span class="gradient-text-hero">Together</span></h2>
       </div>
-      <div class="contact-wrap reveal" data-delay="0.1">
-        <p class="contact-lead">Have a project, role, or just want to talk AI? My inbox is always open.</p>
-        <div class="contact-cards">
-          <a href="mailto:sarthakgoel20112004@gmail.com" class="contact-card magnetic">
-            <div class="contact-card-icon"><i class="fa-solid fa-envelope"></i></div>
-            <div class="contact-card-info">
-              <span class="contact-card-label">Email</span>
-              <span class="contact-card-value">sarthakgoel20112004@gmail.com</span>
+
+      <div class="contact-content reveal" data-delay="0.1">
+        <p class="contact-subtitle">Have an exciting project or opportunity? I'd love to hear from you. Let's create something amazing together.</p>
+
+        <div class="contact-methods">
+          <a href="mailto:sarthakgoel20112004@gmail.com" class="contact-card glass-card magnetic">
+            <div class="contact-icon">
+              <i class="fa-solid fa-envelope"></i>
             </div>
+            <div>
+              <h4>Email</h4>
+              <p>sarthakgoel20112004@gmail.com</p>
+            </div>
+            <i class="fa-solid fa-arrow-right"></i>
           </a>
-          <a href="tel:+917455858603" class="contact-card magnetic">
-            <div class="contact-card-icon"><i class="fa-solid fa-phone"></i></div>
-            <div class="contact-card-info">
-              <span class="contact-card-label">Phone</span>
-              <span class="contact-card-value">+91 74558 58603</span>
+
+          <a href="https://www.linkedin.com/in/sarthak-goel-935326264/" target="_blank" rel="noopener" class="contact-card glass-card magnetic">
+            <div class="contact-icon">
+              <i class="fa-brands fa-linkedin-in"></i>
             </div>
+            <div>
+              <h4>LinkedIn</h4>
+              <p>Connect with me on LinkedIn</p>
+            </div>
+            <i class="fa-solid fa-arrow-right"></i>
           </a>
-          <a href="https://www.linkedin.com/in/sarthak-goel-935326264/" target="_blank" rel="noopener" class="contact-card magnetic">
-            <div class="contact-card-icon"><i class="fa-brands fa-linkedin-in"></i></div>
-            <div class="contact-card-info">
-              <span class="contact-card-label">LinkedIn</span>
-              <span class="contact-card-value">Sarthak Goel</span>
+
+          <a href="https://github.com/sarthakgoel075" target="_blank" rel="noopener" class="contact-card glass-card magnetic">
+            <div class="contact-icon">
+              <i class="fa-brands fa-github"></i>
             </div>
-          </a>
-          <a href="https://github.com/sarthakgoel075" target="_blank" rel="noopener" class="contact-card magnetic">
-            <div class="contact-card-icon"><i class="fa-brands fa-github"></i></div>
-            <div class="contact-card-info">
-              <span class="contact-card-label">GitHub</span>
-              <span class="contact-card-value">@sarthakgoel075</span>
+            <div>
+              <h4>GitHub</h4>
+              <p>Check out my projects and contributions</p>
             </div>
+            <i class="fa-solid fa-arrow-right"></i>
           </a>
         </div>
-        <a href="mailto:sarthakgoel20112004@gmail.com" class="btn btn-primary btn-lg magnetic">
-          <span>Let's Work Together</span><i class="fa-solid fa-arrow-right"></i>
-        </a>
+
+        <div class="contact-footer reveal" data-delay="0.2">
+          <p>Â© 2024 Sarthak Goel. All rights reserved.</p>
+          <p>Crafted with <span class="heart">â™¥</span> by Sarthak</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="footer-inner">
-      <span class="footer-logo">SG</span>
-      <p class="footer-text">Designed & built by <strong>Sarthak Goel</strong> · © <span id="year"></span></p>
-      <div class="footer-socials">
-        <a href="https://github.com/sarthakgoel075" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/sarthak-goel-935326264/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-        <a href="https://leetcode.com/u/sarthakgoel84/" target="_blank" rel="noopener" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+  <!-- GITHUB ACTIVITY -->
+  <section class="section github-section" id="activity">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">07 â€” Live code</span>
+        <h2 class="section-title">GitHub <span class="gradient-text-hero">Activity</span></h2>
+      </div>
+      <div class="github-strip reveal" data-delay="0.1">
+        <a href="https://github.com/sarthakgoel075" target="_blank" rel="noopener" class="github-stat"><strong id="githubRepos">â€”</strong><span>Public repos</span></a>
+        <a href="https://github.com/sarthakgoel075" target="_blank" rel="noopener" class="github-stat"><strong id="githubFollowers">â€”</strong><span>Followers</span></a>
+        <div class="github-stat"><strong>600+</strong><span>DSA problems</span></div>
       </div>
     </div>
-  </footer>
+  </section>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=20261128b"></script>
 </body>
 </html>
+
